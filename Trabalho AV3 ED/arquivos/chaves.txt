@@ -1,0 +1,1 @@
+Java, estruturas, algoritmo, arvores, eficiência, complexidade, busca, inserção, exclusão, hash, tabela, função, desempenho, no, folha, raiz, balanceamento
